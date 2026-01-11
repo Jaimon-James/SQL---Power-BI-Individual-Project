@@ -1,0 +1,6 @@
+product_id,product_name,category,price,cost,stock_quantity
+101,Laptop,Electronics,1200,900,50
+102,Smartphone,Electronics,800,600,100
+103,Tablet,Electronics,300,200,75
+104,Monitor,Accessories,200,150,60
+105,Keyboard,Accessories,50,30,150

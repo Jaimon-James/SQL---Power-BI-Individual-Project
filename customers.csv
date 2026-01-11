@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,gender,age,city,state,signup_date
+1,Alice,Smith,Female,25,New York,NY,2021-01-15
+2,Bob,Jones,Male,34,Los Angeles,CA,2020-12-20
+3,Charlie,Brown,Male,45,Chicago,IL,2022-03-10
+4,Diana,Taylor,Female,29,Houston,TX,2021-06-25
+5,Ethan,Wilson,Male,40,Phoenix,AZ,2020-09-30
